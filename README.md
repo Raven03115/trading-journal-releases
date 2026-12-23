@@ -95,6 +95,8 @@ Trading Journal 是 Windows 桌面版的交易日誌。股票、加密貨幣、�
 
 本軟體只用來記錄和整理交易，不提供投資建議，也不保證計算結果完全正確。投資有風險，請自行判斷並核對重要數字。
 
+[使用條款與免責聲明](TERMS.md) · [第三方授權](THIRD-PARTY-LICENSES.txt)
+
 ---
 
 **English**: Trading Journal is a Windows desktop app for logging and reviewing trades across stocks, crypto, futures and forex. It is currently free, has no ads, needs no account, and keeps your trading data on your own computer. The interface is in Traditional Chinese for now.
