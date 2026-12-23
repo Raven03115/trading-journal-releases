@@ -1,0 +1,15 @@
+name: 許願新功能
+description: 告訴我你想要什麼功能
+title: "[許願] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: 這裡是公開的，請不要貼上帳號、密碼或個人的交易資料。
+  - type: textarea
+    id: wish
+    attributes:
+      label: 你想要什麼功能？
+      description: 說說你會在什麼情況下用到
+    validations:
+      required: true
